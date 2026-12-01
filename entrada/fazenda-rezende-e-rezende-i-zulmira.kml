@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:ns2="http://www.google.com/kml/ext/2.2" xmlns:ns3="http://www.w3.org/2005/Atom" xmlns:ns4="urn:oasis:names:tc:ciq:xsdschema:xAL:2.0">
+    <Document>
+        <Schema name="MVW_REQUERIMENTO_ATP_1" id="MVW_REQUERIMENTO_ATP_1">
+            <SimpleField type="string" name="OBJECTID"/>
+            <SimpleField type="string" name="NOMESPROPRIETARIOS"/>
+            <SimpleField type="string" name="NUMEROESTADUAL"/>
+            <SimpleField type="string" name="CODIGO_CAR_FEDERAL"/>
+            <SimpleField type="string" name="PROTOCOLO"/>
+            <SimpleField type="string" name="NOMEPROPRIEDADE"/>
+            <SimpleField type="string" name="ATIVIDADE"/>
+            <SimpleField type="string" name="SITUACAO"/>
+            <SimpleField type="string" name="APF_NUMERO"/>
+            <SimpleField type="string" name="NUMERO_ART"/>
+            <SimpleField type="string" name="MIGRACAO_ID"/>
+            <SimpleField type="string" name="CODIGO"/>
+            <SimpleField type="string" name="REQUERIMENTO_ID"/>
+            <SimpleField type="string" name="MUNICIPIO_CODIGO"/>
+            <SimpleField type="string" name="MODULOS_FISCAIS"/>
+            <SimpleField type="string" name="PERCENTUAL_SIGEF"/>
+            <SimpleField type="string" name="AREA_HA"/>
+            <SimpleField type="string" name="SUSPENSOS"/>
+        </Schema>
+        <Folder>
+            <name>MVW_REQUERIMENTO_ATP</name>
+            <Placemark id="MVW_REQUERIMENTO_ATP.10368">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#MVW_REQUERIMENTO_ATP_1">
+                        <SimpleData name="OBJECTID">10368</SimpleData>
+                        <SimpleData name="NOMESPROPRIETARIOS">XXX895XXX15 - Zulmira Maria De Rezende</SimpleData>
+                        <SimpleData name="NUMEROESTADUAL">MT156477/2018</SimpleData>
+                        <SimpleData name="CODIGO_CAR_FEDERAL">MT-5103254-9A1D820F1C2F4883BD35BFB696071BB4</SimpleData>
+                        <SimpleData name="PROTOCOLO">MT-5103254-F6EB.4615.7FC7.886A.2C78.B995.1E3E.2CA0</SimpleData>
+                        <SimpleData name="NOMEPROPRIEDADE">FAZENDA REZENDE</SimpleData>
+                        <SimpleData name="ATIVIDADE">[CAR]</SimpleData>
+                        <SimpleData name="SITUACAO">[INDEFERIDO]</SimpleData>
+                        <SimpleData name="CODIGO">323437</SimpleData>
+                        <SimpleData name="REQUERIMENTO_ID">100179</SimpleData>
+                        <SimpleData name="MUNICIPIO_CODIGO">5103254</SimpleData>
+                        <SimpleData name="MODULOS_FISCAIS">18.5</SimpleData>
+                        <SimpleData name="PERCENTUAL_SIGEF">100</SimpleData>
+                        <SimpleData name="AREA_HA">1849.8628</SimpleData>
+                        <SimpleData name="SUSPENSOS">0</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Polygon>
+                    <outerBoundaryIs>
+                        <LinearRing>
+                            <tessellate>1</tessellate>
+                            <coordinates>-59.03598292,-8.82510977 -59.040172954,-8.825108401 -59.044362988,-8.825107032 -59.048553021,-8.825105664 -59.052743055,-8.825104295 -59.056933089,-8.825102926 -59.061123123,-8.825101557 -59.065313156,-8.825100189 -59.06950319,-8.82509882 -59.069523457,-8.829207622 -59.069543725,-8.833316424 -59.069563992,-8.837425225 -59.069584259,-8.841534027 -59.069604526,-8.845642829 -59.069624794,-8.849751631 -59.069645061,-8.853860433 -59.069665328,-8.857969235 -59.069685595,-8.862078036 -59.069705863,-8.866186838 -59.06972613,-8.87029564 -59.065509919,-8.870297131 -59.061293707,-8.870298623 -59.057077496,-8.870300114 -59.052861285,-8.870301605 -59.048645074,-8.870303096 -59.044428862,-8.870304588 -59.040212651,-8.870306079 -59.03599644,-8.87030757 -59.035995211,-8.866198679 -59.035993982,-8.862089788 -59.035992753,-8.857980897 -59.035991524,-8.853872006 -59.035990295,-8.849763115 -59.035989065,-8.845654225 -59.035987836,-8.841545334 -59.035986607,-8.837436443 -59.035985378,-8.833327552 -59.035984149,-8.829218661 -59.03598292,-8.82510977</coordinates>
+                        </LinearRing>
+                    </outerBoundaryIs>
+                </Polygon>
+            </Placemark>
+<Placemark id="MVW_REQUERIMENTO_ATP.10118">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#MVW_REQUERIMENTO_ATP_1">
+                        <SimpleData name="OBJECTID">10118</SimpleData>
+                        <SimpleData name="NOMESPROPRIETARIOS">XXX895XXX15 - Zulmira Maria De Rezende</SimpleData>
+                        <SimpleData name="NUMEROESTADUAL">MT156620/2018</SimpleData>
+                        <SimpleData name="CODIGO_CAR_FEDERAL">MT-5103254-24B05DA750D943C29D6C10FB7012C2B3</SimpleData>
+                        <SimpleData name="PROTOCOLO">MT-5103254-BF88.566C.445C.68AC.3A6F.10AF.823D.5901</SimpleData>
+                        <SimpleData name="NOMEPROPRIEDADE">FAZENDA REZENDE I</SimpleData>
+                        <SimpleData name="ATIVIDADE">[CAR]</SimpleData>
+                        <SimpleData name="SITUACAO">[AGUARDANDO_ANALISE]</SimpleData>
+                        <SimpleData name="CODIGO">319526</SimpleData>
+                        <SimpleData name="REQUERIMENTO_ID">100181</SimpleData>
+                        <SimpleData name="MUNICIPIO_CODIGO">5103254</SimpleData>
+                        <SimpleData name="MODULOS_FISCAIS">2.63</SimpleData>
+                        <SimpleData name="PERCENTUAL_SIGEF">100</SimpleData>
+                        <SimpleData name="AREA_HA">263.0972</SimpleData>
+                        <SimpleData name="SUSPENSOS">0</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Polygon>
+                    <outerBoundaryIs>
+                        <LinearRing>
+                            <tessellate>1</tessellate>
+                            <coordinates>-59.03599644251295,-8.870307574642773 -59.03599171451295,-8.874667034642773 -59.035986987512956,-8.879026494642773 -59.035982259512956,-8.883385953642772 -59.035977531512955,-8.887745413642772 -59.03597280451295,-8.892104873642772 -59.03596807651295,-8.896464333642774 -59.03596334851295,-8.900823792642774 -59.035958621058455,-8.905183252648385 -59.035955412058456,-8.908166363648386 -59.03595220399279,-8.911149475045132 -59.03594754451387,-8.915496228260897 -59.03344704723912,-8.91549705994772 -59.03116334185637,-8.9154978084925 -59.03116784085637,-8.9113897384925 -59.03117233885637,-8.9072816674925 -59.03117683785637,-8.9031735974925 -59.03118133685637,-8.8990655274925 -59.03118583485637,-8.8949574564925 -59.03119033385637,-8.8908493864925 -59.03119483285637,-8.8867413164925 -59.03119933085637,-8.8826332454925 -59.03120382985637,-8.8785251754925 -59.03120832885637,-8.8744171044925 -59.03121282715882,-8.870309034636655 -59.03071675096231,-8.870309151977104 -59.033356596962314,-8.870308362977104 -59.03599644251295,-8.870307574642773</coordinates>
+                        </LinearRing>
+                    </outerBoundaryIs>
+                </Polygon>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>
