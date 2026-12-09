@@ -1,0 +1,12 @@
+{
+ "arquivo": "fazenda-pontal-do-rio-areia-iii.kml",
+ "poligonos": 1,
+ "capa": {
+  "tiles": 12,
+  "falhas": 0
+ },
+ "escopo": {
+  "tiles": 24,
+  "falhas": 0
+ }
+}
