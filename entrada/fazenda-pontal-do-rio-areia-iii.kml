@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:ns2="http://www.google.com/kml/ext/2.2" xmlns:ns3="http://www.w3.org/2005/Atom" xmlns:ns4="urn:oasis:names:tc:ciq:xsdschema:xAL:2.0">
+    <Document>
+        <Schema name="CAR_ATP_1" id="CAR_ATP_1">
+            <SimpleField type="string" name="NOMESPROPRIETARIOS"/>
+            <SimpleField type="string" name="NUMEROESTADUAL"/>
+            <SimpleField type="string" name="CAR_FEDERAL"/>
+            <SimpleField type="string" name="PROTOCOLO"/>
+            <SimpleField type="string" name="NOMEPROPRIEDADE"/>
+            <SimpleField type="string" name="ATIVIDADE"/>
+            <SimpleField type="string" name="SITUACAO_CAR"/>
+            <SimpleField type="string" name="APF_NUMERO"/>
+            <SimpleField type="string" name="NUMERO_ART"/>
+            <SimpleField type="string" name="MIGRACAO_ID"/>
+            <SimpleField type="string" name="CODIGO"/>
+            <SimpleField type="string" name="REQUERIMENTO_ID"/>
+            <SimpleField type="string" name="MUNICIPIO_CODIGO"/>
+            <SimpleField type="string" name="MODULOS_FISCAIS"/>
+            <SimpleField type="string" name="PERCENTUAL_SIGEF"/>
+            <SimpleField type="string" name="AREA_HA"/>
+        </Schema>
+        <Folder>
+            <name>CAR_ATP</name>
+            <Placemark id="CAR_ATP.423046">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#CAR_ATP_1">
+                        <SimpleData name="NOMESPROPRIETARIOS">XXX294079XX - Espólio de David De Oliveira Gouvea</SimpleData>
+                        <SimpleData name="NUMEROESTADUAL">MT155527/2018</SimpleData>
+                        <SimpleData name="CAR_FEDERAL">MT-5108600-6B66BFE8857D4786B28B236F6ABB3F4F</SimpleData>
+                        <SimpleData name="PROTOCOLO">MT-5108600-AFCC.F501.4B6D.0771.BDF0.8EDE.645D.A262</SimpleData>
+                        <SimpleData name="NOMEPROPRIEDADE">FAZENDA PONTAL DO RIO AREIA III</SimpleData>
+                        <SimpleData name="ATIVIDADE">[CAR]</SimpleData>
+                        <SimpleData name="SITUACAO_CAR">[CAR_VALIDADO_EM_REGULARIZACAO]</SimpleData>
+                        <SimpleData name="CODIGO">1101726</SimpleData>
+                        <SimpleData name="REQUERIMENTO_ID">428398</SimpleData>
+                        <SimpleData name="MUNICIPIO_CODIGO">5108600</SimpleData>
+                        <SimpleData name="MODULOS_FISCAIS">118.13</SimpleData>
+                        <SimpleData name="PERCENTUAL_SIGEF">100</SimpleData>
+                        <SimpleData name="AREA_HA">9450.6324</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Polygon>
+                    <outerBoundaryIs>
+                        <LinearRing>
+                            <tessellate>1</tessellate>
+                            <coordinates>-51.76103913,-9.90027607 -51.76531669,-9.90135566 -51.76959425,-9.90243524 -51.7738718,-9.90351482 -51.77814936,-9.90459441 -51.78242692,-9.90567399 -51.78670447,-9.90675358 -51.79098203,-9.90783316 -51.79525959,-9.90891275 -51.79953715,-9.90999233 -51.8038147,-9.91107192 -51.80809226,-9.9121515 -51.81236982,-9.91323109 -51.81664738,-9.91431067 -51.82092493,-9.91539026 -51.82520249,-9.91646984 -51.82424771,-9.92086483 -51.82329293,-9.92525982 -51.82233815,-9.92965481 -51.82138337,-9.9340498 -51.82042859,-9.93844479 -51.81947382,-9.94283978 -51.81851904,-9.94723477 -51.81756426,-9.95162975 -51.81660948,-9.95602474 -51.8156547,-9.96041973 -51.81469992,-9.96481472 -51.81374514,-9.96920971 -51.81279036,-9.9736047 -51.81183558,-9.97799969 -51.8108808,-9.98239468 -51.80992602,-9.98678967 -51.80897124,-9.99118466 -51.80801646,-9.99557965 -51.80706169,-9.99997464 -51.80610691,-10.00436963 -51.80515213,-10.00876461 -51.80419735,-10.0131596 -51.80324257,-10.01755459 -51.80228779,-10.02194958 -51.80133301,-10.02634457 -51.80037823,-10.03073956 -51.80015486,-10.03088724 -51.79595694,-10.02992955 -51.79175902,-10.02897187 -51.78756109,-10.02801418 -51.78336317,-10.0270565 -51.77916525,-10.02609881 -51.77496732,-10.02514112 -51.7707694,-10.02418344 -51.76657148,-10.02322575 -51.76237356,-10.02226807 -51.75817563,-10.02131038 -51.75397771,-10.02035269 -51.74977979,-10.01939501 -51.74558187,-10.01843732 -51.74138394,-10.01747964 -51.73718602,-10.01652195 -51.73548356,-10.01605056 -51.73627683,-10.01336355 -51.73707009,-10.01067653 -51.73799198,-10.00643036 -51.73891386,-10.00218419 -51.73983575,-9.99793802 -51.74075764,-9.99369184 -51.74167952,-9.98944567 -51.74260141,-9.9851995 -51.74352329,-9.98095333 -51.74444518,-9.97670716 -51.74536707,-9.97246099 -51.74628895,-9.96821482 -51.74721084,-9.96396864 -51.74813272,-9.95972247 -51.74905461,-9.9554763 -51.7499765,-9.95123013 -51.75089838,-9.94698396 -51.75182027,-9.94273779 -51.75274216,-9.93849161 -51.75366404,-9.93424544 -51.75458593,-9.92999927 -51.75550781,-9.9257531 -51.7564297,-9.92150693 -51.75735159,-9.91726076 -51.75827347,-9.91301459 -51.75919536,-9.90876841 -51.76011724,-9.90452224 -51.76103913,-9.90027607</coordinates>
+                        </LinearRing>
+                    </outerBoundaryIs>
+                </Polygon>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>
