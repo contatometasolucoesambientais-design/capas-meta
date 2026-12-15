@@ -172,10 +172,19 @@ def baixar(z, y, x):
     return None
 
 
-def renderizar(rings, vista):
+def sem_imagem(im):
+    """Tile cinza "Map data not yet available" da Esri (zoom sem imagem no local)."""
+    if im is None:
+        return False
+    n, cor = max(im.getcolors(T * T))
+    return n > 0.8 * T * T and max(cor) - min(cor) <= 4 and 190 <= cor[0] <= 215
+
+
+def renderizar(rings, vista, recuo=0):
+    """recuo: niveis de zoom a menos nos tiles (mesmo enquadramento, imagem ampliada)."""
     zf, cx, cy = vista
     s = ESCALA
-    z = max(0, min(MAXZ, round(zf)))
+    z = max(0, min(MAXZ, round(zf)) - recuo)
     f = 2 ** (zf - z)
     k = s * f
     w, h = W / f, H / f
@@ -186,6 +195,8 @@ def renderizar(rings, vista):
              for ty in range(math.floor(y0 / T), math.floor((y0 + h - 1e-6) / T) + 1) if 0 <= ty < n]
     with ThreadPoolExecutor(8) as ex:
         imgs = list(ex.map(lambda t: baixar(z, t[1], t[0] % n), tiles))
+    if recuo < 4 and any(sem_imagem(im) for im in imgs):
+        return renderizar(rings, vista, recuo + 1)
     falhas = 0
     for (tx, ty), im in zip(tiles, imgs):
         if im is None:
