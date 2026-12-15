@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:ns2="http://www.google.com/kml/ext/2.2" xmlns:ns3="http://www.w3.org/2005/Atom" xmlns:ns4="urn:oasis:names:tc:ciq:xsdschema:xAL:2.0">
+    <Document>
+        <Schema name="CAR_ATP_1" id="CAR_ATP_1">
+            <SimpleField type="string" name="NOMESPROPRIETARIOS"/>
+            <SimpleField type="string" name="NUMEROESTADUAL"/>
+            <SimpleField type="string" name="CAR_FEDERAL"/>
+            <SimpleField type="string" name="PROTOCOLO"/>
+            <SimpleField type="string" name="NOMEPROPRIEDADE"/>
+            <SimpleField type="string" name="ATIVIDADE"/>
+            <SimpleField type="string" name="SITUACAO_CAR"/>
+            <SimpleField type="string" name="APF_NUMERO"/>
+            <SimpleField type="string" name="NUMERO_ART"/>
+            <SimpleField type="string" name="MIGRACAO_ID"/>
+            <SimpleField type="string" name="CODIGO"/>
+            <SimpleField type="string" name="REQUERIMENTO_ID"/>
+            <SimpleField type="string" name="MUNICIPIO_CODIGO"/>
+            <SimpleField type="string" name="MODULOS_FISCAIS"/>
+            <SimpleField type="string" name="PERCENTUAL_SIGEF"/>
+            <SimpleField type="string" name="AREA_HA"/>
+        </Schema>
+        <Folder>
+            <name>CAR_ATP</name>
+            <Placemark id="CAR_ATP.1841280">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#CAR_ATP_1">
+                        <SimpleData name="NOMESPROPRIETARIOS">XXX368789XX - Maria Lisete Maggi Zanette; XXX594479XX - Luiz Zanette</SimpleData>
+                        <SimpleData name="NUMEROESTADUAL">MT191333/2020</SimpleData>
+                        <SimpleData name="CAR_FEDERAL">MT-5107875-609857952A5F462693724A7F53E02812</SimpleData>
+                        <SimpleData name="PROTOCOLO">MT-5107875-A681.4730.14FA.828A.415E.5F60.0D90.F2DD</SimpleData>
+                        <SimpleData name="NOMEPROPRIEDADE">FAZENDA ÁGUA LIMPA I</SimpleData>
+                        <SimpleData name="ATIVIDADE">[CAR]</SimpleData>
+                        <SimpleData name="SITUACAO_CAR">[AGUARDANDO_ENVIO_PRA]</SimpleData>
+                        <SimpleData name="NUMERO_ART">1220200119232</SimpleData>
+                        <SimpleData name="CODIGO">1499758</SimpleData>
+                        <SimpleData name="REQUERIMENTO_ID">1847729</SimpleData>
+                        <SimpleData name="MUNICIPIO_CODIGO">5107875</SimpleData>
+                        <SimpleData name="MODULOS_FISCAIS">10.03</SimpleData>
+                        <SimpleData name="PERCENTUAL_SIGEF">100</SimpleData>
+                        <SimpleData name="AREA_HA">1002.7461</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Polygon>
+                    <outerBoundaryIs>
+                        <LinearRing>
+                            <tessellate>1</tessellate>
+                            <coordinates>-58.60609162194623,-12.576108566177654 -58.601732976946224,-12.575411837177654 -58.597374332946224,-12.574715108177655 -58.59301568794623,-12.574018379177653 -58.588657043857786,-12.573321650707047 -58.584267868857786,-12.572619656707047 -58.57987869285778,-12.571917661707047 -58.57548951785778,-12.571215667707047 -58.57110034285778,-12.570513672707047 -58.56671116785778,-12.569811678707048 -58.5623219921278,-12.56910968405914 -58.56212283456704,-12.569077849331453 -58.56211888486331,-12.569063860436032 -58.56143546891798,-12.56858917815414 -58.56051680031141,-12.56817028438583 -58.560029230828754,-12.567620329749507 -58.559855435662804,-12.566910800624127 -58.55992478268081,-12.566690274006447 -58.56133578868081,-12.562461889006446 -58.562746795420836,-12.55823350354117 -58.56590156042083,-12.55871725054117 -58.569056326074154,-12.559200998272479 -58.572467150074154,-12.559718578272479 -58.57587797307416,-12.56023615727248 -58.579288797074156,-12.56075373727248 -58.582699620576975,-12.561271317220227 -58.587109354576974,-12.561942651220226 -58.59151908857697,-12.562613985220228 -58.595928821576976,-12.563285319220228 -58.600338555576975,-12.563956653220227 -58.60474828972838,-12.56462798668363 -58.608866881728375,-12.565258376683632 -58.6129854732377,-12.565888767147767 -58.6167984812377,-12.566459867147767 -58.6206114902377,-12.567030968147767 -58.6244244982377,-12.567602068147767 -58.62823750671065,-12.568173168940314 -58.63232618271065,-12.568798349940314 -58.63641485859731,-12.569423531151795 -58.63581997059731,-12.573171628151796 -58.635225082597316,-12.576919725151795 -58.634630194933045,-12.580667821791153 -58.630553255933044,-12.580016499791153 -58.626476316933044,-12.579365177791153 -58.62239937793304,-12.578713854791152 -58.61832243893304,-12.578062532791153 -58.61424549993305,-12.577411210791153 -58.61016856093305,-12.576759888791154 -58.60609162194623,-12.576108566177654</coordinates>
+                        </LinearRing>
+                    </outerBoundaryIs>
+                </Polygon>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>
