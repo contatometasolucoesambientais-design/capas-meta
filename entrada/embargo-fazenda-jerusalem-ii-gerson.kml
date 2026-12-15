@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="EMBARGO_IBAMA_CASCALHEIRA_GERSON" id="EMBARGO_IBAMA_CASCALHEIRA_GERSON">
+	<SimpleField name="origem_geo" type="string"></SimpleField>
+	<SimpleField name="seq_tad" type="float"></SimpleField>
+	<SimpleField name="num_tad" type="string"></SimpleField>
+	<SimpleField name="serie_tad" type="string"></SimpleField>
+	<SimpleField name="cod_uf" type="string"></SimpleField>
+	<SimpleField name="uf" type="string"></SimpleField>
+	<SimpleField name="cod_munici" type="float"></SimpleField>
+	<SimpleField name="municipio" type="string"></SimpleField>
+	<SimpleField name="nome_imove" type="string"></SimpleField>
+	<SimpleField name="des_locali" type="string"></SimpleField>
+	<SimpleField name="nome_embar" type="string"></SimpleField>
+	<SimpleField name="cpf_cnpj_e" type="string"></SimpleField>
+	<SimpleField name="sit_desmat" type="string"></SimpleField>
+	<SimpleField name="tipo_area" type="string"></SimpleField>
+	<SimpleField name="num_auto_i" type="string"></SimpleField>
+	<SimpleField name="serie_auto" type="string"></SimpleField>
+	<SimpleField name="cod_tipo_b" type="string"></SimpleField>
+	<SimpleField name="des_tipo_b" type="string"></SimpleField>
+	<SimpleField name="operacao" type="string"></SimpleField>
+	<SimpleField name="unid_contr" type="string"></SimpleField>
+	<SimpleField name="ordem_fisc" type="string"></SimpleField>
+	<SimpleField name="cd_acao_fi" type="string"></SimpleField>
+	<SimpleField name="num_proces" type="string"></SimpleField>
+	<SimpleField name="des_tad" type="string"></SimpleField>
+	<SimpleField name="des_infrac" type="string"></SimpleField>
+	<SimpleField name="num_longit" type="string"></SimpleField>
+	<SimpleField name="num_latitu" type="string"></SimpleField>
+	<SimpleField name="dat_embarg" type="string"></SimpleField>
+	<SimpleField name="dat_impres" type="string"></SimpleField>
+	<SimpleField name="dat_ult_al" type="string"></SimpleField>
+	<SimpleField name="num_long_1" type="float"></SimpleField>
+	<SimpleField name="num_lati_1" type="float"></SimpleField>
+	<SimpleField name="qtd_area_d" type="float"></SimpleField>
+	<SimpleField name="qtd_area_e" type="float"></SimpleField>
+	<SimpleField name="dat_ult__1" type="string"></SimpleField>
+	<SimpleField name="st_area_sh" type="float"></SimpleField>
+	<SimpleField name="st_perimet" type="float"></SimpleField>
+</Schema>
+<Folder><name>EMBARGO_IBAMA_CASCALHEIRA_GERSON</name>
+  <Placemark id="EMBARGO_IBAMA_CASCALHEIRA_GERSON.1">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#EMBARGO_IBAMA_CASCALHEIRA_GERSON">
+		<SimpleData name="origem_geo">Polígono</SimpleData>
+		<SimpleData name="seq_tad">0</SimpleData>
+		<SimpleData name="num_tad">B485B8D5</SimpleData>
+		<SimpleData name="cod_uf">51</SimpleData>
+		<SimpleData name="uf">MT</SimpleData>
+		<SimpleData name="cod_munici">5100201</SimpleData>
+		<SimpleData name="municipio">Água Boa</SimpleData>
+		<SimpleData name="des_locali">Fazenda Jerusalém II</SimpleData>
+		<SimpleData name="nome_embar">GERSON LUÍS GARBUIO</SimpleData>
+		<SimpleData name="cpf_cnpj_e">47644613072</SimpleData>
+		<SimpleData name="sit_desmat">D</SimpleData>
+		<SimpleData name="tipo_area">Desmatamento</SimpleData>
+		<SimpleData name="num_auto_i">ZCN52BLM</SimpleData>
+		<SimpleData name="cod_tipo_b">3</SimpleData>
+		<SimpleData name="des_tipo_b">Cerrado</SimpleData>
+		<SimpleData name="unid_contr">Coordenação de Fiscalização da Flora</SimpleData>
+		<SimpleData name="ordem_fisc">DF595779</SimpleData>
+		<SimpleData name="cd_acao_fi">03SRAJA</SimpleData>
+		<SimpleData name="des_tad">Constatada desmatamento de floresta nativa do bioma Cerrado sem autorização, fica embargada uma área de 8,72 hectares no imóvel FAZENDA JERUSALÉM II, CAR: MT-5100201-05B0DB8D2E6C4FF3844978D0357AB96D, conforme relação de vértices em anexo. O embar</SimpleData>
+		<SimpleData name="des_infrac">Infração da Flora(Não Classificada-Móvel)</SimpleData>
+		<SimpleData name="num_longit">52° 12' 10.100'' W</SimpleData>
+		<SimpleData name="num_latitu">14° 07' 18.200'' S</SimpleData>
+		<SimpleData name="dat_embarg">2026/10/20</SimpleData>
+		<SimpleData name="dat_impres">2001/01/01</SimpleData>
+		<SimpleData name="dat_ult_al">2001/01/01</SimpleData>
+		<SimpleData name="num_long_1">-52.20280457</SimpleData>
+		<SimpleData name="num_lati_1">-14.12172222</SimpleData>
+		<SimpleData name="qtd_area_d">0.00000000</SimpleData>
+		<SimpleData name="qtd_area_e">8.71910000</SimpleData>
+		<SimpleData name="dat_ult__1">2001/01/01</SimpleData>
+		<SimpleData name="st_area_sh">0.00000729840</SimpleData>
+		<SimpleData name="st_perimet">0.01260725445</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>-52.203384316,-14.123380341 -52.2036881069999,-14.123280167 -52.204026429,-14.1232197529999 -52.204183507,-14.12300226 -52.2039418479999,-14.122615606 -52.203869351,-14.1225431079999 -52.203814977,-14.12238603 -52.204080802,-14.122065832 -52.2042378799999,-14.121691261 -52.204340585,-14.121334815 -52.204364751,-14.121129405 -52.204340585,-14.1209058699999 -52.2042680879999,-14.1205856729999 -52.204123092,-14.120392346 -52.204014346,-14.1203077649999 -52.2036518579999,-14.120464843 -52.203216872,-14.1205373409999 -52.202564394,-14.120392346 -52.202081076,-14.12036818 -52.20176692,-14.120489009 -52.201585676,-14.120634004 -52.2016038,-14.1209119119999 -52.201476929,-14.121153571 -52.2013681829999,-14.121346898 -52.200818409,-14.121431478 -52.200576751,-14.1215523069999 -52.2003713409999,-14.121667095 -52.200552585,-14.1218604219999 -52.200909031,-14.121938961 -52.2013319339999,-14.1221927029999 -52.201501095,-14.121987293 -52.201609842,-14.1218664639999 -52.201803169,-14.1218906299999 -52.201779003,-14.12209604 -52.2017065049999,-14.1222652009999 -52.202345072,-14.12301961 -52.203384316,-14.123380341</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>
