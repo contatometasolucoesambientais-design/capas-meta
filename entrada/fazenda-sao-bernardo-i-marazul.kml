@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Fazenda São Bernardo I</name>
+<Style id="p"><LineStyle><color>ff00ffff</color><width>3</width></LineStyle><PolyStyle><color>2600ffff</color></PolyStyle></Style>
+<Style id="v"><IconStyle><scale>0.6</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href></Icon></IconStyle></Style>
+<Placemark><name>Fazenda São Bernardo I</name><description>Título Definitivo INTERMAT 037.019 - Rosário Oeste/MT - 79,4232 ha</description><styleUrl>#p</styleUrl><Polygon><tessellate>1</tessellate><outerBoundaryIs><LinearRing><coordinates>-56.931415509,-15.332594872,0 -56.939217539,-15.338093979,0 -56.944530772,-15.334844055,0 -56.938712957,-15.327806832,0 -56.931415509,-15.332594872,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+</Document></kml>
