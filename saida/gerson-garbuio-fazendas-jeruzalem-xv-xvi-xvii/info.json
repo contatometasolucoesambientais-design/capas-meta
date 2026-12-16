@@ -1,0 +1,12 @@
+{
+ "arquivo": "gerson-garbuio-fazendas-jeruzalem-xv-xvi-xvii.kml",
+ "poligonos": 3,
+ "capa": {
+  "tiles": 35,
+  "falhas": 0
+ },
+ "escopo": {
+  "tiles": 15,
+  "falhas": 0
+ }
+}
