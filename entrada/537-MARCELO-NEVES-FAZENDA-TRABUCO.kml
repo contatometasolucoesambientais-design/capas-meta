@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:ns2="http://www.google.com/kml/ext/2.2" xmlns:ns3="http://www.w3.org/2005/Atom" xmlns:ns4="urn:oasis:names:tc:ciq:xsdschema:xAL:2.0">
+    <Document>
+        <Schema name="CAR_ATP_1" id="CAR_ATP_1">
+            <SimpleField type="string" name="NOMESPROPRIETARIOS"/>
+            <SimpleField type="string" name="NUMEROESTADUAL"/>
+            <SimpleField type="string" name="CAR_FEDERAL"/>
+            <SimpleField type="string" name="PROTOCOLO"/>
+            <SimpleField type="string" name="NOMEPROPRIEDADE"/>
+            <SimpleField type="string" name="ATIVIDADE"/>
+            <SimpleField type="string" name="SITUACAO_CAR"/>
+            <SimpleField type="string" name="APF_NUMERO"/>
+            <SimpleField type="string" name="NUMERO_ART"/>
+            <SimpleField type="string" name="MIGRACAO_ID"/>
+            <SimpleField type="string" name="CODIGO"/>
+            <SimpleField type="string" name="REQUERIMENTO_ID"/>
+            <SimpleField type="string" name="MUNICIPIO_CODIGO"/>
+            <SimpleField type="string" name="MODULOS_FISCAIS"/>
+            <SimpleField type="string" name="PERCENTUAL_SIGEF"/>
+            <SimpleField type="string" name="AREA_HA"/>
+        </Schema>
+        <Folder>
+            <name>CAR_ATP</name>
+            <Placemark id="CAR_ATP.1859516">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#CAR_ATP_1">
+                        <SimpleData name="NOMESPROPRIETARIOS">XXX311096XX - Joao  Francisco  Das  Neves  Neto; XXX131031XX - Solange Maria Costa Marques Neves</SimpleData>
+                        <SimpleData name="NUMEROESTADUAL">MT15235/2017</SimpleData>
+                        <SimpleData name="CAR_FEDERAL">MT-5106505-368FCAD38E6044F595086FD24132C657</SimpleData>
+                        <SimpleData name="NOMEPROPRIEDADE">Fazenda Trabuco</SimpleData>
+                        <SimpleData name="ATIVIDADE">[CAR]</SimpleData>
+                        <SimpleData name="SITUACAO_CAR">[AGUARDANDO_ENVIO_PRA]</SimpleData>
+                        <SimpleData name="MIGRACAO_ID">64830</SimpleData>
+                        <SimpleData name="CODIGO">1505393</SimpleData>
+                        <SimpleData name="REQUERIMENTO_ID">1865966</SimpleData>
+                        <SimpleData name="MUNICIPIO_CODIGO">5106109</SimpleData>
+                        <SimpleData name="MODULOS_FISCAIS">3.99</SimpleData>
+                        <SimpleData name="PERCENTUAL_SIGEF">100</SimpleData>
+                        <SimpleData name="AREA_HA">319.0181</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Polygon>
+                    <outerBoundaryIs>
+                        <LinearRing>
+                            <tessellate>1</tessellate>
+                            <coordinates>-56.50404670000001,-15.776821515483286 -56.50414607,-15.77538812548187 -56.50359655,-15.774011745480506 -56.50369524,-15.772156195478665 -56.50394905000001,-15.771563815478078 -56.50296778,-15.770625235477148 -56.50287109,-15.770083115476607 -56.50297464,-15.769710315476239 -56.50271501,-15.769549705476079 -56.50248457,-15.769463035475995 -56.50232812,-15.769110265475643 -56.50248860000001,-15.768387055474927 -56.50287669,-15.768306735474848 -56.50288414999999,-15.767535215474082 -56.50260435,-15.76725803547381 -56.50281625,-15.767010595473566 -56.50261668,-15.766767325473321 -56.50280033,-15.766377155472938 -56.50287071,-15.765947365472506 -56.50323481,-15.765553515472122 -56.50360157,-15.765500435472067 -56.50384093,-15.76536902547194 -56.50405635,-15.765331955471899 -56.50419137000001,-15.765120135471687 -56.504416920000004,-15.765020725471595 -56.50439583,-15.764949745471528 -56.50421311,-15.764871775471448 -56.50425333,-15.764346275470926 -56.50426948,-15.763871135470456 -56.5039688,-15.763030705469616 -56.50440062,-15.762583855469174 -56.50432112,-15.762500535469096 -56.504619309999995,-15.76223950546883 -56.50447404,-15.761956115468557 -56.50888867,-15.761506775468114 -56.51330329,-15.761057435467666 -56.51771791,-15.760608085467222 -56.52213254,-15.760158745466779 -56.52654716000001,-15.759709395466327 -56.523811130000006,-15.762817975469412 -56.521075110000005,-15.765926555472488 -56.51893752000001,-15.768347935474887 -56.51679994,-15.770769325477286 -56.51466236,-15.77319070547969 -56.51179897,-15.776439985482911 -56.50893559,-15.779689265486134 -56.5060722,-15.782938545489353 -56.50575524,-15.78266186548908 -56.50566549,-15.782852155489271 -56.50547363,-15.782829165489252 -56.50541403,-15.782907365489326 -56.505112909999994,-15.782726145489145 -56.50490377,-15.782391725488816 -56.50463933,-15.782440265488866 -56.50473246000001,-15.782189005488615 -56.50450061,-15.782178505488602 -56.50462937,-15.781707905488137 -56.50437894,-15.781692015488124 -56.50425665,-15.781994925488423 -56.504132680000005,-15.781895985488317 -56.50384557,-15.781715755488143 -56.50384348,-15.78113756548757 -56.50343871,-15.781003875487437 -56.50336021,-15.780626295487066 -56.50335316000001,-15.780592385487026 -56.50328833,-15.780235565486674 -56.50291917,-15.779109445485558 -56.50319528,-15.778757225485203 -56.50320611,-15.778393335484846 -56.5031275,-15.777507225483971 -56.50340902,-15.777297175483765 -56.50404670000001,-15.776821515483286</coordinates>
+                        </LinearRing>
+                    </outerBoundaryIs>
+                </Polygon>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>
