@@ -1,0 +1,12 @@
+{
+ "arquivo": "530-marazul-todas.kml",
+ "poligonos": 4,
+ "capa": {
+  "tiles": 35,
+  "falhas": 0
+ },
+ "escopo": {
+  "tiles": 24,
+  "falhas": 0
+ }
+}
